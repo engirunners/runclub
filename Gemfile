@@ -4,7 +4,7 @@ source 'https://rubygems.org'
 
 ruby '3.2.2'
 
-gem 'rails', '~> 7.2.2'
+gem 'rails', '~> 7.2.3'
 
 gem 'activeadmin'
 gem 'activeadmin_quill_editor'
@@ -32,7 +32,7 @@ gem 'turbo-rails'
 gem 'whenever', require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem 'image_processing', '~> 1.13'
+gem 'image_processing', '~> 1.14'
 
 group :development do
   gem 'bullet'
@@ -43,7 +43,7 @@ group :development do
   gem 'bcrypt_pbkdf', '~> 1.1'
   gem 'capistrano', '~> 3.17', require: false
   gem 'capistrano3-nginx', '~> 2.0', require: false
-  gem 'capistrano3-puma', '6.0.0.beta.1', require: false
+  gem 'capistrano3-puma', '8.0.0', require: false
   gem 'capistrano-bundler', '~> 2.1', require: false
   gem 'capistrano-rails', '~> 1.7', require: false
   gem 'capistrano-rbenv', '~> 2.2', require: false
