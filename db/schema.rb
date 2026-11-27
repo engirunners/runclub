@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.2].define(version: 2026_03_06_145234) do
+ActiveRecord::Schema[7.2].define(version: 2026_11_27_205300) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "plpgsql"
 
@@ -83,6 +83,7 @@ ActiveRecord::Schema[7.2].define(version: 2026_03_06_145234) do
     t.string "telegram_link"
     t.text "description"
     t.string "lichess_link"
+    t.string "run5k_link"
     t.index ["nickname"], name: "index_athletes_on_nickname", unique: true
   end
 

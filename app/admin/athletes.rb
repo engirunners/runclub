@@ -6,7 +6,7 @@ ActiveAdmin.register Athlete do
   permit_params(
     :nickname, :image, :first_name, :last_name, :birth_date, :hide_birth_date, :debut_date, :exit_date, :description,
     :parkrun_link, :gender, :fiveverst_link, :s95_link, :probeg_link, :strava_link, :telegram_link, :instagram_link,
-    :lichess_link,
+    :lichess_link, :run5k_link,
   )
 
   config.paginate = false
@@ -28,6 +28,7 @@ ActiveAdmin.register Athlete do
     column(:s95_link, sortable: false) { |a| a.s95_link.present? }
     column(:probeg_link, sortable: false) { |a| a.probeg_link.present? }
     column(:strava_link, sortable: false) { |a| a.strava_link.present? }
+    column(:run5k_link, sortable: false) { |a| a.run5k_link.present? }
     column(:parkrun_link, sortable: false) { |a| a.parkrun_link.present? }
     column(:telegram_link, sortable: false) { |a| a.telegram_link.present? }
     column(:instagram_link, sortable: false) { |a| a.instagram_link.present? }
@@ -50,6 +51,7 @@ ActiveAdmin.register Athlete do
       row :s95_link
       row :probeg_link
       row :strava_link
+      row :run5k_link
       row :parkrun_link
       row :telegram_link
       row :instagram_link
@@ -94,6 +96,7 @@ ActiveAdmin.register Athlete do
       f.input :s95_link
       f.input :probeg_link
       f.input :strava_link
+      f.input :run5k_link
       f.input :parkrun_link
       f.input :telegram_link
       f.input :instagram_link

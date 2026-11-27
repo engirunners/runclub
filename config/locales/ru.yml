@@ -55,6 +55,7 @@ ru:
           male: М
           female: Ж
         strava_link: Strava
+        run5k_link: run5k.run
         parkrun_link: Parkrun
         fiveverst_link: 5 вёрст
         s95_link: S95
@@ -127,6 +128,7 @@ ru:
   s95: S95
   parkrun: Parkrun
   strava: Strava
+  run5k: run5k.run
   instagram: Инстаграм
   telegram: Телеграм
   lichess: Lichess
